@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Card" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scenes/screens/card.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"squire"
+display_name = "Escudero"
+cost = 2
+attack = 2
+defense = 2
+hp = 6
+color = Color(0.4, 0.5, 0.8, 1)

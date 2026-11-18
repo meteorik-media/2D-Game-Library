@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="Troop" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scenes/screens/troop.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"volador"
+display_name = "Volador"
+cost = 5
+kind = &"troop"
+domain = &"flying"
+hp = 5
+attack = 4
+defense = 0
+speed = 1.8
+attack_range = 0.9
+attack_cooldown = 0.8
+color = Color(0.75, 0.65, 0.9, 1)

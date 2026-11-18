@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Item" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scenes/inventory/item.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"bed"
+display_name = "Cama"
+description = "Interactúa para dormir y pasar al día siguiente."
+category = 4
+color = Color(0.55, 0.42, 0.6, 1)
+unbreakable = true
+size = Vector2i(1, 2)
+sleeps = true
+price = 0

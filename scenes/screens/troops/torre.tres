@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="Troop" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scenes/screens/troop.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"torre"
+display_name = "Torre"
+cost = 0
+kind = &"tower"
+domain = &"land"
+hp = 40
+attack = 0
+defense = 2
+speed = 0.0
+attack_range = 0.0
+attack_cooldown = 0.0
+lifespan = 0.0
+color = Color(0.9, 0.75, 0.2, 1)

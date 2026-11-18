@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="Troop" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scenes/screens/troop.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"bombardeo"
+display_name = "Bombardeo"
+cost = 3
+kind = &"artillery"
+hp = 0
+attack = 5
+defense = 0
+speed = 0.0
+attack_range = 0.0
+attack_cooldown = 0.0
+lifespan = 0.0
+radius = 1.5
+color = Color(0.9, 0.45, 0.15, 1)

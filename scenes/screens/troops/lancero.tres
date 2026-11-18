@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Troop" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scenes/screens/troop.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"lancero"
+display_name = "Lancero"
+cost = 4
+hp = 7
+attack = 4
+defense = 1
+speed = 1.1
+attack_cooldown = 1.0
+color = Color(0.9, 0.55, 0.15, 1)

@@ -1,0 +1,15 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Ad-hoc debug recordings from tests/record_gif.gd, and the smoke-test
+# screenshots -- both are for local marketing/debugging use, not needed in
+# git history.
+/tests/gifs/
+/tests/screenshots/
+
+# Export output (export.bat)
+/build/
+
+# Per-machine Godot path for export.bat
+/export.local.bat

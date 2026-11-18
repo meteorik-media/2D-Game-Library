@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Item" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scenes/inventory/item.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"chair"
+display_name = "Silla"
+description = "Una silla de madera."
+category = 4
+color = Color(0.7, 0.5, 0.3, 1)
+unbreakable = true
+sittable = true
+price = 0

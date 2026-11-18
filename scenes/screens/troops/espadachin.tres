@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Troop" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scenes/screens/troop.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"espadachin"
+display_name = "Espadachín"
+cost = 3
+hp = 6
+attack = 3
+defense = 1
+speed = 1.4
+attack_cooldown = 0.9
+color = Color(0.55, 0.6, 0.75, 1)

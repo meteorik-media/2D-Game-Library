@@ -1,0 +1,49 @@
+The Library License
+
+Copyright (c) 2026 Meteorik Gaming
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this repository ("The Library") to use, copy, modify, merge, and
+incorporate its systems, code, and assets into your own projects, including
+commercial ones, without restriction on what you build with them.
+
+If you sell or distribute a game or a complete system made with The Library,
+mention that it was made with The Library (a line in the credits or on the
+store page is enough).
+
+What this permission does NOT cover:
+
+1. Selling The Library itself. You may not resell it, repackage it, or charge
+   for access to it, as a whole or in substantially unmodified form (for
+   example, re-uploading this repository or its systems as-is to an asset
+   store, marketplace, or paywall).
+2. Selling addons, plugins, extensions or add-on packs for The Library. Work
+   that only makes sense as a part of The Library, rather than as a game or a
+   complete system of its own, may be shared for free but not sold.
+
+What you build with it (your own game, tool, or complete system) is yours to
+license and sell however you like, under the rule above about mentioning it.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+This license covers the original code and content in this repository. Bundled
+third-party components keep their own, separate licenses:
+
+- `assets/typography/` (Pixelify Sans) — SIL Open Font License, see
+  `assets/typography/OFL.txt`.
+- `addons/dialogic/` (Dialogic) — MIT License, see `addons/dialogic/LICENSE`.
+- Any character/sprite templates sourced from Eris Esra's Character
+  Templates Pack (https://erisesra.itch.io/character-templates-pack) keep
+  that pack's own terms: commercial use of your finished work is allowed,
+  but the templates themselves may not be resold or redistributed — as-is or
+  modified — as a standalone asset pack. Required credit for free/non-commercial
+  use: "Original character template created by Eris Esra:
+  https://erisesra.itch.io/character-templates-pack".

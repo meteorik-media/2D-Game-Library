@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Item" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scenes/inventory/item.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"leather_boots"
+display_name = "Botas de cuero"
+description = "Buen agarre."
+category = 3
+color = Color(0.45, 0.32, 0.2, 1)
+equip_slot = 4
+defense = 1
+price = 16

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="Troop" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scenes/screens/troop.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"torreta"
+display_name = "Torreta"
+cost = 4
+kind = &"building"
+domain = &"land"
+hp = 6
+attack = 5
+defense = 0
+speed = 0.0
+attack_range = 2.5
+attack_cooldown = 0.8
+lifespan = 25.0
+color = Color(0.55, 0.2, 0.2, 1)

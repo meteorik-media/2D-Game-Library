@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Card" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scenes/screens/card.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"shieldbearer"
+display_name = "Portaescudos"
+cost = 3
+attack = 1
+defense = 4
+hp = 10
+color = Color(0.5, 0.4, 0.2, 1)

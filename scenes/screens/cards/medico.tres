@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Card" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scenes/screens/card.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"medico"
+display_name = "Médico"
+cost = 2
+unit_type = &"healer"
+attack = 3
+defense = 0
+hp = 5
+color = Color(0.4, 0.85, 0.8, 1)

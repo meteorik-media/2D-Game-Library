@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Troop" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scenes/screens/troop.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"explorador"
+display_name = "Explorador"
+cost = 2
+hp = 3
+attack = 2
+defense = 0
+speed = 2.2
+attack_cooldown = 0.7
+color = Color(0.4, 0.85, 0.6, 1)

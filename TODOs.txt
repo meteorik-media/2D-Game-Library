@@ -1,0 +1,37 @@
+THE LIBRARY — TODOs
+====================
+Living backlog, not a spec. Update as things get done or reprioritized.
+See SYSTEMS.md for what already exists (FILE_GUIDE.md for a file-by-file
+breakdown of it); CHANGELOG.md for how it got there.
+
+Finished items are pruned from this file once they're committed -- the
+full story of how/why (the investigation, the fix, what covers it in
+tests) lives in git history and CHANGELOG.md, not here. This file only
+ever tracks what's still open.
+
+GAMEPLAY BACKLOG
+----------------
+- [ ] Clothes don't change the character sprite (equipment only affects defense)
+      -- pushed to the art/sprites backlog, not important yet.
+- [ ] Pickup art, per-mob drops in the main room's hostile -- pushed to the
+      art/sprites backlog, not important yet.
+- [ ] More schedules: the plan format (NpcSchedule) is data-only, so new NPCs are
+      cheap -- but there is no day-of-week / event override table yet. (Schedules
+      themselves are now shown in the Social tab's Horario, see NpcProfiles.)
+- [ ] Real pixel art for the isometric floor/walls (placeholder-only today)
+      -- pushed to the art/sprites backlog, not important yet.
+
+ARCADE ROOM (all 6 minigames shipped; no open follow-ups)
+----------------------------------------------------------------------------
+
+SOUTH ROOM (skeleton + bed + Achievements + Minimap landed; extras below)
+-------------------------------------------------------------------------
+- [ ] More cozy/homey furniture for the south room (a table, a rug, ...) --
+      nice-to-have. The chair is sittable as of 1.6.4.
+FEATURE IDEAS (not started)
+----------------------------
+- (none listed in this edition.)
+
+TESTING
+-------
+- (none open right now.)

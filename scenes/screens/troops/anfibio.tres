@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="Troop" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scenes/screens/troop.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"anfibio"
+display_name = "Anfibio"
+cost = 4
+kind = &"troop"
+domain = &"amphibious"
+hp = 8
+attack = 3
+defense = 1
+speed = 1.3
+attack_range = 0.8
+attack_cooldown = 0.9
+color = Color(0.3, 0.7, 0.5, 1)

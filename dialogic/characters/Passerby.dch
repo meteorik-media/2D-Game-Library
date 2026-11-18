@@ -1,0 +1,21 @@
+{
+"@path": "res://addons/dialogic/Resources/character.gd",
+"@subpath": NodePath(""),
+&"_translation_id": "",
+&"color": Color(1, 0.65, 0.3, 1),
+&"custom_info": {
+"prefix": "",
+"sound_mood_default": "",
+"sound_moods": {},
+"style": "",
+"suffix": ""
+},
+&"default_portrait": "",
+&"description": "Placeholder character for the INTERACTABLE NPC type -- no portrait art yet (deliberately, see SYSTEMS.md's \"Deliberately deferred\"), name-only dialogue box. Swap for real character art/identity in a later pass; color matches the overworld NPC's tint.",
+&"display_name": "Passerby",
+&"mirror": false,
+&"nicknames": [""],
+&"offset": Vector2(0, 0),
+&"portraits": {},
+&"scale": 1.0
+}
