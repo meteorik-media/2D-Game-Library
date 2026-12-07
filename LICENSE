@@ -39,6 +39,8 @@ third-party components keep their own, separate licenses:
 
 - `assets/typography/` (Pixelify Sans) — SIL Open Font License, see
   `assets/typography/OFL.txt`.
+- `assets/portraits/` (portrait art, collaboration with StarSin Studios): see
+  `assets/portraits/LICENSE.md`.
 - `addons/dialogic/` (Dialogic) — MIT License, see `addons/dialogic/LICENSE`.
 - Any character/sprite templates sourced from Eris Esra's Character
   Templates Pack (https://erisesra.itch.io/character-templates-pack) keep

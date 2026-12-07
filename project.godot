@@ -42,7 +42,12 @@ directories/dtl_directory={
 "npc_chat_placeholder": "res://dialogic/timelines/npc_chat_placeholder.dtl",
 "npc_intro_placeholder": "res://dialogic/timelines/npc_intro_placeholder.dtl"
 }
-layout/style_directory={}
+layout/style_directory={
+"": "res://dialogic/portrait_style.tres",
+"Portrait": "res://dialogic/portrait_style.tres"
+}
+layout/style_list=["res://dialogic/portrait_style.tres"]
+layout/default_style="res://dialogic/portrait_style.tres"
 
 [display]
 

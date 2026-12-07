@@ -57,6 +57,14 @@ const EN := {
 	# ---- screen_base.gd ----
 	"Volver": "Back",
 
+	# ---- portrait_maker.gd ----
+	"Retrato": "Portrait",
+	"Peinado": "Hairstyle",
+	"Color de pelo": "Hair color",
+	"Piel": "Skin",
+	"Color de accesorio": "Accessory color",
+	"Emoción": "Mood",
+
 	# ---- options_screen.gd ----
 	"OPCIONES": "OPTIONS",
 	"Volumen": "Volume",

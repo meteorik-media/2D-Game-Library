@@ -883,3 +883,8 @@ how these fit together; this section goes one level deeper, file by file.
 - **`autoload/build.gd`** (autoload-callable `Build`, no `extends` —
   static-only) — `Build.edition()` (`DEV`/`RELEASE`), from a custom
   feature tag per export preset; the editor always reads as `DEV`.
+
+## Dialogue portraits
+
+- `scenes/portrait/` (view, looks, maker, textbox layer), `assets/portraits/` (layers; see its README and LICENSE.md),
+  `dialogic/portrait_style.tres`, `scenes/common/palette_ramp.gd` + `assets/palettes/`, `assets/shaders/palette_ramp.gdshader`.

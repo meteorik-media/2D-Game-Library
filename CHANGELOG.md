@@ -11,6 +11,13 @@ The 1.6 feature set plus the bug fixes found since, and the public licensing
 documents. This build keeps the 1.6.5 label even though it includes these
 backports.
 
+### Added
+
+- **Dialogue portraits** (backport of the 1.11.0 / 1.12.1 work): `scenes/portrait/` (animated `PortraitView`, `PortraitLooks`,
+  `PortraitMaker`, the wooden `portrait_textbox` Dialogic layer), `assets/portraits/` (own stickman art, 12 moods) and
+  `dialogic/portrait_style.tres`. Timeline lines take a mood: `Passerby (happy): ...`. A "Retrato" button on the profile
+  screen opens the maker. `PaletteRamp` and its shader come along for the skin / hair tint. `tests/portrait_test.gd`.
+
 ### Fixed
 
 - **Unreadable text on light themes.** The shop's price tag and gold counter and the shop / crafting /

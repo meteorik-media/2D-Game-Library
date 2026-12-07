@@ -4,17 +4,15 @@
 # (autoload/favor.gd): a friendly/rude/neutral answer calls Favor.add_favor()
 # (or doesn't), visible live in PauseMenu's Social tab and the show_favor
 # devtools overlay above the textbox.
-join Passerby
-Passerby: Oh -- hey! Didn't expect company all the way out here.
-Passerby: This is just a placeholder line, wired up so Interact has something to open.
+Passerby (happy): Oh -- hey! Didn't expect company all the way out here.
+Passerby (neutral): This is just a placeholder line, wired up so Interact has something to open.
 - Ask what this place is
-	Passerby: Honestly? Just a proof-of-concept room. Four walls and you.
+	Passerby (content): Honestly? Just a proof-of-concept room. Four walls and you.
 	do Favor.add_favor_to_talker(20)
 - Tell them to get out of your way
-	Passerby: ...Wow. Okay then.
+	Passerby (angry): ...Wow. Okay then.
 	do Favor.add_favor_to_talker(-15)
 - Say nothing and step back
-	Passerby: ...Suit yourself. I'll be right here.
+	Passerby (sad): ...Suit yourself. I'll be right here.
 Passerby: Catch you around.
-leave Passerby
 [end_timeline]

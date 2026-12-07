@@ -86,6 +86,10 @@ func _build_left_column(parent: Control) -> void:
 	name_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	column.add_child(name_label)
 
+	var portrait_button := UiKit.button(Loc.t("Retrato"), 18, true)
+	portrait_button.pressed.connect(func() -> void: PortraitMaker.open(character_id if character_id != "" else "player"))
+	column.add_child(portrait_button)
+
 	if character_id != "":
 		_hearts = HeartsRow.new(HEARTS_SIZE)
 		_hearts.size_flags_horizontal = Control.SIZE_SHRINK_CENTER

@@ -19,7 +19,7 @@ func _ready() -> void:
 	panel.anchor_bottom = 1.0
 	panel.offset_left = -160.0
 	panel.offset_right = 160.0
-	panel.offset_bottom = -260.0  # just above where the VN textbox sits
+	panel.offset_bottom = -360.0  # just above where the portrait textbox sits
 	panel.offset_top = panel.offset_bottom - 40.0
 	panel.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	add_child(panel)

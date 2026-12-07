@@ -9,6 +9,7 @@ components below keep their own, separate licenses.
 | Dialogic (dialogue addon) | `addons/dialogic/` | MIT, see `addons/dialogic/LICENSE`. The few files kept from its `Example Assets/` (the "next" indicator and the typing sounds by Tim Krief, CC BY-SA 4.0, see `sound-effects/LICENSE.txt`) are defaults of Dialogic's stock layout; keep that license file if you redistribute the addon |
 | Character Templates Pack by Eris Esra | `assets/characters/Template-*` | The pack's own terms (below) |
 | Godot Engine | not bundled | MIT, https://godotengine.org/license |
+| Portrait art, collaboration with StarSin Studios | `assets/portraits/` | Collaboration license, see `assets/portraits/LICENSE.md` |
 
 ## Character templates (Eris Esra)
 

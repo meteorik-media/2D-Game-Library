@@ -3,8 +3,6 @@
 # short, non-branching, triggerable any time. Favor.add_favor_once_per_day()
 # caps the trickle at once per in-game day so it can't be farmed by
 # re-chatting back to back.
-join Passerby
-Passerby: Still just walls and me out here. Thanks for stopping by again.
+Passerby (content): Still just walls and me out here. Thanks for stopping by again.
 do Favor.add_favor_once_per_day_to_talker(5)
-leave Passerby
 [end_timeline]
